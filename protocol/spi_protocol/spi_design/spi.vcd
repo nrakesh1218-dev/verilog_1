@@ -1,0 +1,256 @@
+$date
+	Tue Dec  8 09:01:39 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_spi_master_mode1 $end
+$var wire 1 ! sclk $end
+$var wire 1 " mosi $end
+$var wire 1 # done $end
+$var wire 8 $ data_out [7:0] $end
+$var wire 1 % cs $end
+$var reg 1 & clk $end
+$var reg 8 ' data_in [7:0] $end
+$var reg 1 ( miso $end
+$var reg 1 ) rst $end
+$var reg 8 * slave_data [7:0] $end
+$var reg 1 + start $end
+$var integer 32 , i [31:0] $end
+$scope module uut $end
+$var wire 1 & clk $end
+$var wire 8 - data_in [7:0] $end
+$var wire 1 ( miso $end
+$var wire 1 ) rst $end
+$var wire 1 + start $end
+$var parameter 2 . DONE $end
+$var parameter 2 / IDLE $end
+$var parameter 2 0 LOAD $end
+$var parameter 2 1 TRANSFER $end
+$var reg 4 2 bit_count [3:0] $end
+$var reg 1 % cs $end
+$var reg 8 3 data_out [7:0] $end
+$var reg 1 # done $end
+$var reg 2 4 edge_count [1:0] $end
+$var reg 1 " mosi $end
+$var reg 8 5 rx_reg [7:0] $end
+$var reg 1 ! sclk $end
+$var reg 2 6 state [1:0] $end
+$var reg 8 7 tx_reg [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 1
+b1 0
+b0 /
+b11 .
+$end
+#0
+$dumpvars
+b0 7
+b0 6
+b0 5
+b0 4
+b0 3
+b0 2
+b10110010 -
+bx ,
+0+
+b10110010 *
+1)
+0(
+b10110010 '
+0&
+1%
+b0 $
+0#
+0"
+0!
+$end
+#5
+1&
+#10
+0&
+#15
+1&
+#20
+0&
+0)
+#25
+1&
+#30
+0&
+1+
+#35
+b1 6
+1&
+#40
+0&
+0+
+#45
+b110 ,
+1(
+b10 6
+0%
+1"
+b10110010 7
+1&
+#50
+0&
+#55
+b1 4
+b1 2
+b1 5
+1!
+1&
+#60
+0&
+#65
+b101 ,
+0(
+b0 4
+0"
+b1100100 7
+0!
+1&
+#70
+0&
+#75
+b1 4
+b10 2
+b10 5
+1!
+1&
+#80
+0&
+#85
+b100 ,
+1(
+b0 4
+1"
+b11001000 7
+0!
+1&
+#90
+0&
+#95
+b1 4
+b11 2
+b101 5
+1!
+1&
+#100
+0&
+#105
+b11 ,
+b0 4
+b10010000 7
+0!
+1&
+#110
+0&
+#115
+b1 4
+b100 2
+b1011 5
+1!
+1&
+#120
+0&
+#125
+b10 ,
+0(
+b0 4
+0"
+b100000 7
+0!
+1&
+#130
+0&
+#135
+b1 4
+b101 2
+b10110 5
+1!
+1&
+#140
+0&
+#145
+b1 ,
+b0 4
+b1000000 7
+0!
+1&
+#150
+0&
+#155
+b1 4
+b110 2
+b101100 5
+1!
+1&
+#160
+0&
+#165
+b0 ,
+1(
+b0 4
+1"
+b10000000 7
+0!
+1&
+#170
+0&
+#175
+b1 4
+b111 2
+b1011001 5
+1!
+1&
+#180
+0&
+#185
+b11111111111111111111111111111111 ,
+0(
+b0 4
+0"
+b0 7
+0!
+1&
+#190
+0&
+#195
+b11 6
+b10110010 $
+b10110010 3
+b1 4
+b1000 2
+b10110010 5
+1!
+1&
+#200
+0&
+#205
+b0 6
+1#
+0!
+1%
+1&
+#210
+0&
+#215
+0#
+1&
+#220
+0&
+#225
+1&
+#230
+0&
+#235
+1&
